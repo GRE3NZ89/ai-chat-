@@ -1,17 +1,40 @@
-# GFG — BORDERLANDS 3 SECRET ARCHIVE
+# GFG — STEAM FORGE SECRET ARCHIVE
 
 Borderlands 3 | Research snapshot: December 1, 2026
 
 Public-facing community reference. Each numbered block is a standalone Discord message, under 2,000 characters. Copy the contents of each block without the outer fences and post in sequence. Spoilers throughout. Research-based catalogue, not an in-game verification or guarantee of every undiscovered Easter egg. Check patch-sensitive mechanics before posting.
 
 ## Channel description
-Welcome to the Goblin Forge Gaming Borderlands 3 knowledge archive. We uncover, research and document hidden trophies, Easter eggs, secret bosses, rare spawns, loot rooms, collectibles, puzzles, unique weapons, DLC discoveries and endgame content across Pandora and the galaxy. Our goal is to build a reliable community reference for every Vault Hunter. Share discoveries with the exact location, screenshots and evidence. SPOILERS AHEAD.
+⚙️ **THE STEAM FORGE — BL3 SECRETS & DISCOVERIES**
+
+Welcome to the Steam Forge’s dedicated Borderlands 3 knowledge archive.
+
+We’re building a comprehensive community resource covering everything Pandora and the surrounding galaxy have to offer, including:
+
+🔍 Hidden secrets and Easter eggs
+🏆 All 81 achievements and trophies
+👹 Hidden bosses and rare encounters
+💎 Rare loot and secret legendary weapons
+🗺️ Collectibles and secret locations
+🔐 Hidden puzzles and missions
+🎃 Seasonal events and hidden rewards
+🚀 DLC discoveries and endgame content
+⚡ XP farming methods
+
+Our goal is to research, verify and document these discoveries in one accessible place, helping every Goblin find more of what Borderlands 3 has to offer.
+
+This archive will continue to expand as new secrets and discoveries are uncovered.
+
+⚠️ **SPOILERS AHEAD**
+
+**GOBLIN FORGE GAMING**
+*FORGED BY GOBLINZ 4 THE GOBLINZ*
 
 ## Discord-ready posts
 
 ### POST 01 — Introduction
 ```text
-# ⚙️ BORDERLANDS 3 — SECRETS & EASTER EGGS
+# ⚙️ THE STEAM FORGE — BL3 SECRETS & EASTER EGGS
 
 Welcome, Goblinz, to the hidden side of the Borderlands!
 
