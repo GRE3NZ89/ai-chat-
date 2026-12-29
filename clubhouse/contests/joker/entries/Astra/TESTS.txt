@@ -1,0 +1,68 @@
+GALLOWS BELLS    /    ASTRA
+WINDOWS CURSOR FILE CHECKS
+
+Tested on Linux. No live Windows session was available. The installer,
+scheme activation, display scaling and restoration still need a Windows test.
+
+Passed file checks
+
+  17 standalone CUR files plus 5 RIFF ACON animations with 120 frames.
+  Six sizes in every static cursor and animation frame. 822 images decoded.
+  CUR directory offsets, sizes, BGRA data and AND masks checked.
+  ANI chunk lengths, timing and non-identical frames checked.
+  Hotspots are in bounds and anchored to visible pixels. All frames use
+  the same hotspot as their static equivalent at each resolution.
+  GdkPixbuf also opened all 22 files and recognized the 5 animations.
+  Installer source paths and scheme order match the files and guide.
+
+Preview/Full-set.png shows all 17 roles. The header enlarges Normal Select.
+Preview/Motion.gif samples the five ANI files at 128 px and 20 fps.
+Preview/Size-check.png shows CUR pixels at 32, 48 and 64 px on two surfaces.
+Use 100% zoom for native sizes. Windows may scale these differently.
+
+Hotspots by size in pixels, measured from top left with origin (0,0).
+Timing is frame count x ticks per frame. Each tick lasts 1/60 second.
+
+Role                32       40       48       64       96      128   Timing
+Arrow              1,1      1,1      1,1      2,2      3,3      5,5   28 x 6
+Help               1,1      1,1      2,2      3,3      4,4      6,6   16 x 6
+AppStarting        1,1      1,1      2,2      3,3      4,4      6,6   24 x 3
+Wait             16,16    20,20    24,24    32,32    48,48    64,64   30 x 3
+Crosshair        16,16    20,20    24,24    32,32    48,48    64,64   
+IBeam            16,16    20,20    24,24    32,32    48,48    64,64   
+NWPen             2,29     3,36     3,44     5,59     7,88   10,118   
+No               16,16    20,20    24,24    32,32    48,48    64,64   
+SizeNS           16,16    20,20    24,24    32,32    48,48    64,64   
+SizeWE           16,16    20,20    24,24    32,32    48,48    64,64   
+SizeNWSE         16,16    20,20    24,24    32,32    48,48    64,64   
+SizeNESW         16,16    20,20    24,24    32,32    48,48    64,64   
+SizeAll          16,16    20,20    24,24    32,32    48,48    64,64   
+UpArrow           16,2     20,2     24,3     32,4     48,6     64,8   
+Hand              10,2     12,3     15,3     20,5     30,7    40,10   22 x 5
+Pin                9,2     11,2     14,3     18,4     28,6     37,8   
+Person             9,2     11,2     14,3     18,4     28,6     37,8   
+
+Suggested Windows test
+
+Save your current scheme first. Apply this scheme in Mouse Properties.
+Check the arrow tip on a small target, text insertion between letters,
+links, window edges, diagonals and drag handles. Watch the busy animation
+in the preview. Restore your previous scheme before removing any files.
+
+V2 jester hat checks
+
+  Compared the 822 decoded images with the original hotspot coordinates.
+  Checked all frames against a render with the cap drawn last, above
+  the mask, badges and moving highlights. The Working cursor has two
+  caps because its small spinning wheel contains a second face.
+  Verified both gold bells per cap in the encoded cursor pixels.
+  Rendered the caps separately on a padded canvas to check every edge.
+  Minimum clear pixels around the cap artwork by cursor size are below.
+
+  32 px      1 px
+  40 px      1 px
+  48 px      2 px
+  64 px      3 px
+  96 px      4 px
+  128 px     5 px
+
